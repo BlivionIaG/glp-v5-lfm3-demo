@@ -1,0 +1,35 @@
+{
+  "model": "/Users/kletorch/models/LFM3-1.7B",
+  "v4": "runs/french-add.gguf",
+  "v5": "runs/french-v5-basis-late12-mix0p75.gguf",
+  "probe_layer": 12,
+  "rows": 10,
+  "arms": {
+    "base": {
+      "ppl": 50.12411336951215,
+      "ppl_delta_pct": 0.0,
+      "mean_kl": 0.0,
+      "coord_base_mean": 0.05187257025390864,
+      "coord_steer_mean": 0.05187257025390864,
+      "coord_shift_mean": 0.0
+    },
+    "v4": {
+      "ppl": 257.6861257733993,
+      "ppl_delta_pct": 414.0961274940698,
+      "mean_kl": 2.0896452246388337,
+      "coord_base_mean": 0.05187257025390864,
+      "coord_steer_mean": 0.5563559770584107,
+      "coord_shift_mean": 0.504483406804502
+    },
+    "v5": {
+      "ppl": 151.6584155581063,
+      "ppl_delta_pct": 202.56578194229385,
+      "mean_kl": 1.4408708057432333,
+      "coord_base_mean": 0.05187257025390864,
+      "coord_steer_mean": 0.5358884274959564,
+      "coord_shift_mean": 0.48401585724204776
+    }
+  },
+  "v5_target_probe": 0.6972373723983765,
+  "v5_target_error_probe": 0.16134894490242002
+}
