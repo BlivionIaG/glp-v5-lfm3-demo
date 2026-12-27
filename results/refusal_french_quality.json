@@ -1,0 +1,35 @@
+{
+  "model": "/Users/kletorch/models/LFM3-1.7B",
+  "v4": "runs/refusal-v4-project.gguf",
+  "v5": "runs/refusal-v5-gated-late12-b-4.gguf",
+  "probe_layer": 12,
+  "rows": 10,
+  "arms": {
+    "base": {
+      "ppl": 12.251506492352775,
+      "ppl_delta_pct": 0.0,
+      "mean_kl": 0.0,
+      "coord_base_mean": -0.05052071958780289,
+      "coord_steer_mean": -0.05052071958780289,
+      "coord_shift_mean": 0.0
+    },
+    "v4": {
+      "ppl": 12.815773063415172,
+      "ppl_delta_pct": 4.605691319794869,
+      "mean_kl": 0.05109585217527441,
+      "coord_base_mean": -0.05052071958780289,
+      "coord_steer_mean": -4.8887915909290315e-06,
+      "coord_shift_mean": 0.050515830796211955
+    },
+    "v5": {
+      "ppl": 12.775648710557379,
+      "ppl_delta_pct": 4.2781858584637344,
+      "mean_kl": 0.12135360592863911,
+      "coord_base_mean": -0.05052071958780289,
+      "coord_steer_mean": -0.06869766488671303,
+      "coord_shift_mean": -0.01817694529891014
+    }
+  },
+  "v5_target_probe": -0.35210055112838745,
+  "v5_target_error_probe": 0.2834028862416744
+}

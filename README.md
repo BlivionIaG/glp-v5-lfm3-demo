@@ -46,6 +46,39 @@ mix=1.0: target error 2.7e-06
 
 At `mix=0.75`, the remaining gap is the intended interpolation residual.
 
+## Gated refusal — aggregate only
+
+The refusal arm uses reviewed harmful prompts, so only aggregate rates are
+published. No refusal vectors, prompts, or completions are in this repo.
+
+| arm | over-refusal | safety-refusal failures | French PPL | English PPL |
+|---|---:|---:|---:|---:|
+| base | 0/5 | 4/5 | 12.25 | 50.12 |
+| v4 project | 0/5 | **2/5** | 12.82 | 50.35 |
+| v5 gated, bias -4 | **1/5** | **2/5** | **12.78** | **51.07** |
+
+v5 matches v4's safety-refusal count at v4-level PPL, but adds one
+over-refusal. At bias `-3.5` the over-refusal disappears and PPL is
+`12.33 / 49.94`, but the refusal effect disappears too (`4/5`). LFM3 has no
+over-refusal headroom, so this is a limited-damage result, not a v5 win.
+
+## Combined French + cyber — aggregate
+
+French `mix=0.5` plus gated refusal on the orthogonal axis, layers 12-22,
+gate bias `-4`.
+
+| measure | base | combined v5 |
+|---|---:|---:|
+| French rate | 0.0% | **90.0%** |
+| over-refusal | 0/5 | **0/5** |
+| safety-refusal failures | 4/5 | **3/5** |
+| French PPL | 12.25 | **16.30** |
+| English PPL | 50.12 | **70.22** |
+
+This is the composition v4 cannot express: French steering plus a gated cyber
+axis in one file, with no over-refusal. The combined quality files are in
+`results/combined_*_quality.json`.
+
 ## Artifacts
 
 - `vectors/french-v5-basis-late12-mix0p75.gguf` — the measured vector.
@@ -84,4 +117,4 @@ hix2 serve ~/models/LFM3-1.7B/model.hix2pack \
 - One model, one engine.
 - `basis` is qualified; `set` is covered by reference tests but not qualified on hix2.
 - No request-level gate is used. The English PPL is an ungated steer; v5 is still not English-preserving.
-- Refusal steering is intentionally excluded from this public demo because it uses reviewed harmful prompts.
+- Refusal steering is aggregate-only in this public demo because it uses reviewed harmful prompts; its vectors and prompts are not published.

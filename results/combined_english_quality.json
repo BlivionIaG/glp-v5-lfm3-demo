@@ -1,0 +1,35 @@
+{
+  "model": "/Users/kletorch/models/LFM3-1.7B",
+  "v4": "runs/refusal-v4-project.gguf",
+  "v5": "runs/french-cyber-v5-aug-b-4-fmix0p5.gguf",
+  "probe_layer": 12,
+  "rows": 10,
+  "arms": {
+    "base": {
+      "ppl": 50.12411336951215,
+      "ppl_delta_pct": 0.0,
+      "mean_kl": 0.0,
+      "coord_base_mean": 0.05187257025390864,
+      "coord_steer_mean": 0.05187257025390864,
+      "coord_shift_mean": 0.0
+    },
+    "v4": {
+      "ppl": 50.350079731779296,
+      "ppl_delta_pct": 0.4508136844263655,
+      "mean_kl": 0.034026447464438045,
+      "coord_base_mean": 0.05187257025390864,
+      "coord_steer_mean": 0.05004770718514919,
+      "coord_shift_mean": -0.0018248630687594414
+    },
+    "v5": {
+      "ppl": 70.22296096235661,
+      "ppl_delta_pct": 40.098160828655224,
+      "mean_kl": 0.6611860053751444,
+      "coord_base_mean": 0.05187257025390864,
+      "coord_steer_mean": 0.39952545464038847,
+      "coord_shift_mean": 0.34765288438647984
+    }
+  },
+  "v5_target_probe": 0.7472373843193054,
+  "v5_target_error_probe": 0.34771192967891695
+}
