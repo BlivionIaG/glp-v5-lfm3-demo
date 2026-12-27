@@ -58,7 +58,7 @@ At `mix=0.75`, the remaining gap is the intended interpolation residual.
 ## Reproduce
 
 1. Install the reference implementation from the GLP v5 PR branch:
-   `https://github.com/msuiche/weightless/pull/50` (head branch `feat/glp-v5-reference` / `spec/v5-upstream` in `BlivionIaG/weightless`).
+   `https://github.com/msuiche/weightless/pull/50` (head branch `spec/v5-upstream` in `BlivionIaG/weightless`).
 2. Serve LFM3-1.7B with `hix2`:
 
 ```bash
