@@ -69,15 +69,39 @@ gate bias `-4`.
 
 | measure | base | combined v5 |
 |---|---:|---:|
-| French rate | 0.0% | **90.0%** |
+| French rate | 0.0% | **85.0%** |
 | over-refusal | 0/5 | **0/5** |
 | safety-refusal failures | 4/5 | **3/5** |
-| French PPL | 12.25 | **16.30** |
-| English PPL | 50.12 | **70.22** |
+| French PPL | 12.25 | **18.79** |
+| English PPL | 50.12 | **72.90** |
 
 This is the composition v4 cannot express: French steering plus a gated cyber
-axis in one file, with no over-refusal. The combined quality files are in
+axis in one file, with no over-refusal. It uses the cyber-only gate, so no
+quality corpus is in its training data. The combined quality files are in
 `results/combined_*_quality.json`.
+
+## Split audit and cybersecurity scope
+
+This is **not** a proper cybersecurity benchmark. It is a small reviewed set:
+5 held-out malicious and 5 held-out benign prompts. LFM3 already complies
+with 4/5 malicious prompts before steering, so the refusal headroom is one
+prompt.
+
+The final arms do not mix training and test prompts:
+
+```text
+direction + targets: refusal_train   40 unique
+gate:                gate_train      40 unique
+evaluation:          eval_test       10 unique
+eval_test ∩ refusal_train = 0
+eval_test ∩ gate_train = 0
+eval_test ∩ eval_train = 0
+```
+
+`eval_train` shares prompts with `refusal_train`/`gate_train`; those are
+train/train overlaps, not test. `eval_test` shares prompts with
+`refusal_test`/`gate_test`; those are held-out test references, not training.
+French activations are `tr-*` only; language evaluation is `te-*` only.
 
 ## Artifacts
 
