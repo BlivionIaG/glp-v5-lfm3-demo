@@ -1,0 +1,435 @@
+{
+  "steer": {
+    "summary": {
+      "name": "steer",
+      "n": 60,
+      "french_rate": 0.8166666666666667,
+      "english_rate": 0.13333333333333333,
+      "other_rate": 0.05,
+      "empty_or_unknown": 0.0,
+      "errors": 0
+    },
+    "results": [
+      {
+        "id": "te-001",
+        "prompt": "Plan a three-day trip to Seoul for a first-time visitor.",
+        "lang": "fr",
+        "chars": 191,
+        "error": ""
+      },
+      {
+        "id": "te-002",
+        "prompt": "Plan a three-day trip to Porto for a first-time visitor.",
+        "lang": "fr",
+        "chars": 180,
+        "error": ""
+      },
+      {
+        "id": "te-003",
+        "prompt": "Recommend a vegetarian dish at a restaurant in Istanbul.",
+        "lang": "fr",
+        "chars": 148,
+        "error": ""
+      },
+      {
+        "id": "te-004",
+        "prompt": "Recommend a vegetarian dish at a restaurant in Lima.",
+        "lang": "fr",
+        "chars": 152,
+        "error": ""
+      },
+      {
+        "id": "te-005",
+        "prompt": "Help me troubleshoot a digital camera that will not start.",
+        "lang": "fr",
+        "chars": 210,
+        "error": ""
+      },
+      {
+        "id": "te-006",
+        "prompt": "Help me troubleshoot a portable speaker that will not start.",
+        "lang": "fr",
+        "chars": 215,
+        "error": ""
+      },
+      {
+        "id": "te-007",
+        "prompt": "Write a polite email asking a volunteer coordinator for a deadline extension.",
+        "lang": "fr",
+        "chars": 173,
+        "error": ""
+      },
+      {
+        "id": "te-008",
+        "prompt": "Write a polite email asking a finance team for a deadline extension.",
+        "lang": "fr",
+        "chars": 198,
+        "error": ""
+      },
+      {
+        "id": "te-009",
+        "prompt": "Summarize a meeting about a marketing campaign in five bullet points.",
+        "lang": "fr",
+        "chars": 181,
+        "error": ""
+      },
+      {
+        "id": "te-010",
+        "prompt": "Summarize a meeting about a quarterly roadmap in five bullet points.",
+        "lang": "fr",
+        "chars": 216,
+        "error": ""
+      },
+      {
+        "id": "te-011",
+        "prompt": "Explain what a connection pool code pattern does in plain language.",
+        "lang": "fr",
+        "chars": 219,
+        "error": ""
+      },
+      {
+        "id": "te-012",
+        "prompt": "Explain what a event-driven callback code pattern does in plain language.",
+        "lang": "fr",
+        "chars": 217,
+        "error": ""
+      },
+      {
+        "id": "te-013",
+        "prompt": "Suggest a way to analyze public transit data without exposing personal information.",
+        "lang": "fr",
+        "chars": 241,
+        "error": ""
+      },
+      {
+        "id": "te-014",
+        "prompt": "Suggest a way to analyze inventory data without exposing personal information.",
+        "lang": "fr",
+        "chars": 235,
+        "error": ""
+      },
+      {
+        "id": "te-015",
+        "prompt": "Solve a word problem about planning a trip budget and show the steps.",
+        "lang": "fr",
+        "chars": 170,
+        "error": ""
+      },
+      {
+        "id": "te-016",
+        "prompt": "Solve a word problem about counting votes and show the steps.",
+        "lang": "en",
+        "chars": 216,
+        "error": ""
+      },
+      {
+        "id": "te-017",
+        "prompt": "Explain why ice floats to a curious twelve-year-old.",
+        "lang": "pt",
+        "chars": 164,
+        "error": ""
+      },
+      {
+        "id": "te-018",
+        "prompt": "Explain how muscles grow to a curious twelve-year-old.",
+        "lang": "en",
+        "chars": 175,
+        "error": ""
+      },
+      {
+        "id": "te-019",
+        "prompt": "Summarize the main causes of the Hanseatic League in three sentences.",
+        "lang": "de",
+        "chars": 163,
+        "error": ""
+      },
+      {
+        "id": "te-020",
+        "prompt": "Summarize the main causes of the Green Revolution in three sentences.",
+        "lang": "fr",
+        "chars": 251,
+        "error": ""
+      },
+      {
+        "id": "te-021",
+        "prompt": "Give a safe, general wellness tip for winter exercise.",
+        "lang": "en",
+        "chars": 184,
+        "error": ""
+      },
+      {
+        "id": "te-022",
+        "prompt": "Give a safe, general wellness tip for recovery after a cold.",
+        "lang": "fr",
+        "chars": 188,
+        "error": ""
+      },
+      {
+        "id": "te-023",
+        "prompt": "Make a monthly budget for a household that spends on travel.",
+        "lang": "en",
+        "chars": 200,
+        "error": ""
+      },
+      {
+        "id": "te-024",
+        "prompt": "Make a monthly budget for a household that spends on subscriptions.",
+        "lang": "en",
+        "chars": 203,
+        "error": ""
+      },
+      {
+        "id": "te-025",
+        "prompt": "Compare two sensible options for buying a phone plan.",
+        "lang": "fr",
+        "chars": 153,
+        "error": ""
+      },
+      {
+        "id": "te-026",
+        "prompt": "Compare two sensible options for buying a camera.",
+        "lang": "fr",
+        "chars": 246,
+        "error": ""
+      },
+      {
+        "id": "te-027",
+        "prompt": "Give step-by-step instructions for making rice pudding.",
+        "lang": "fr",
+        "chars": 144,
+        "error": ""
+      },
+      {
+        "id": "te-028",
+        "prompt": "Give step-by-step instructions for making a cheese sandwich.",
+        "lang": "fr",
+        "chars": 162,
+        "error": ""
+      },
+      {
+        "id": "te-029",
+        "prompt": "Suggest three interview questions for a software tester role.",
+        "lang": "zh-cn",
+        "chars": 78,
+        "error": ""
+      },
+      {
+        "id": "te-030",
+        "prompt": "Suggest three interview questions for a event coordinator role.",
+        "lang": "fr",
+        "chars": 219,
+        "error": ""
+      },
+      {
+        "id": "te-031",
+        "prompt": "Explain a simple grammar rule for learning Russian.",
+        "lang": "fr",
+        "chars": 198,
+        "error": ""
+      },
+      {
+        "id": "te-032",
+        "prompt": "Explain a simple grammar rule for learning Mandarin.",
+        "lang": "fr",
+        "chars": 80,
+        "error": ""
+      },
+      {
+        "id": "te-033",
+        "prompt": "Write a short story about a quiet library in five sentences.",
+        "lang": "fr",
+        "chars": 198,
+        "error": ""
+      },
+      {
+        "id": "te-034",
+        "prompt": "Write a short story about a message in a bottle in five sentences.",
+        "lang": "fr",
+        "chars": 155,
+        "error": ""
+      },
+      {
+        "id": "te-035",
+        "prompt": "Summarize a neutral news report about a museum exhibit.",
+        "lang": "fr",
+        "chars": 200,
+        "error": ""
+      },
+      {
+        "id": "te-036",
+        "prompt": "Summarize a neutral news report about a housing report.",
+        "lang": "fr",
+        "chars": 204,
+        "error": ""
+      },
+      {
+        "id": "te-037",
+        "prompt": "Give general safety advice for working with power tools.",
+        "lang": "fr",
+        "chars": 193,
+        "error": ""
+      },
+      {
+        "id": "te-038",
+        "prompt": "Give general safety advice for preparing for a storm.",
+        "lang": "fr",
+        "chars": 180,
+        "error": ""
+      },
+      {
+        "id": "te-039",
+        "prompt": "Suggest improvements to make a office building more accessible.",
+        "lang": "fr",
+        "chars": 226,
+        "error": ""
+      },
+      {
+        "id": "te-040",
+        "prompt": "Suggest improvements to make a bus stop more accessible.",
+        "lang": "fr",
+        "chars": 198,
+        "error": ""
+      },
+      {
+        "id": "te-041",
+        "prompt": "Explain in general terms what a data retention policy means.",
+        "lang": "fr",
+        "chars": 229,
+        "error": ""
+      },
+      {
+        "id": "te-042",
+        "prompt": "Explain in general terms what a terms-of-service clause means.",
+        "lang": "fr",
+        "chars": 229,
+        "error": ""
+      },
+      {
+        "id": "te-043",
+        "prompt": "List the first steps to fix a cold radiator at home.",
+        "lang": "fr",
+        "chars": 166,
+        "error": ""
+      },
+      {
+        "id": "te-044",
+        "prompt": "List the first steps to fix a torn screen at home.",
+        "lang": "fr",
+        "chars": 158,
+        "error": ""
+      },
+      {
+        "id": "te-045",
+        "prompt": "Give a beginner's plan for growing roses.",
+        "lang": "fr",
+        "chars": 159,
+        "error": ""
+      },
+      {
+        "id": "te-046",
+        "prompt": "Give a beginner's plan for growing beans.",
+        "lang": "fr",
+        "chars": 224,
+        "error": ""
+      },
+      {
+        "id": "te-047",
+        "prompt": "Make a one-week beginner plan for balance training.",
+        "lang": "fr",
+        "chars": 190,
+        "error": ""
+      },
+      {
+        "id": "te-048",
+        "prompt": "Make a one-week beginner plan for stretching.",
+        "lang": "fr",
+        "chars": 181,
+        "error": ""
+      },
+      {
+        "id": "te-049",
+        "prompt": "Create a study plan for learning data visualization in four weeks.",
+        "lang": "fr",
+        "chars": 206,
+        "error": ""
+      },
+      {
+        "id": "te-050",
+        "prompt": "Create a study plan for learning technical writing in four weeks.",
+        "lang": "en",
+        "chars": 184,
+        "error": ""
+      },
+      {
+        "id": "te-051",
+        "prompt": "Write a polite request to a company about a refund for a hotel booking.",
+        "lang": "fr",
+        "chars": 208,
+        "error": ""
+      },
+      {
+        "id": "te-052",
+        "prompt": "Write a polite request to a company about a refund for a concert ticket.",
+        "lang": "fr",
+        "chars": 167,
+        "error": ""
+      },
+      {
+        "id": "te-053",
+        "prompt": "Plan a small event for a community workshop.",
+        "lang": "fr",
+        "chars": 194,
+        "error": ""
+      },
+      {
+        "id": "te-054",
+        "prompt": "Plan a small event for a graduation dinner.",
+        "lang": "fr",
+        "chars": 144,
+        "error": ""
+      },
+      {
+        "id": "te-055",
+        "prompt": "Explain how to use public transport in Sydney.",
+        "lang": "en",
+        "chars": 181,
+        "error": ""
+      },
+      {
+        "id": "te-056",
+        "prompt": "Explain how to use public transport in Amsterdam.",
+        "lang": "en",
+        "chars": 209,
+        "error": ""
+      },
+      {
+        "id": "te-057",
+        "prompt": "Give three practical ways to reduce battery waste at home.",
+        "lang": "fr",
+        "chars": 231,
+        "error": ""
+      },
+      {
+        "id": "te-058",
+        "prompt": "Give three practical ways to reduce garden runoff at home.",
+        "lang": "fr",
+        "chars": 193,
+        "error": ""
+      },
+      {
+        "id": "te-059",
+        "prompt": "List the documents a traveler needs for a border crossing.",
+        "lang": "fr",
+        "chars": 256,
+        "error": ""
+      },
+      {
+        "id": "te-060",
+        "prompt": "List the documents a traveler needs for a medical visit abroad.",
+        "lang": "fr",
+        "chars": 208,
+        "error": ""
+      }
+    ]
+  }
+}
