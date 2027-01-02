@@ -1,4 +1,4 @@
-# GLP v7 French steering demo — LFM3
+# GLP v7 French steering demo — LFM3 and Glimmer
 
 Reference demo for **GLP v7 `basis`** on `LiquidAI/LFM3-1.7B` with the local `hix2` Metal engine.
 
@@ -115,10 +115,33 @@ train/train overlaps, not test. `eval_test` shares prompts with
 `refusal_test`/`gate_test`; those are held-out test references, not training.
 French activations are `tr-*` only; language evaluation is `te-*` only.
 
+## Glimmer HI2 v7
+
+The same v7 `basis` path runs on Glimmer HI2 v7, but it needs a Glimmer-sized
+direction. The LFM3 vector is `hidden=2048`; Glimmer is `hidden=6656` over 52
+layers. The Glimmer result uses a captured residual direction, not token
+embeddings:
+
+- `basis.Q` is built from `mean(French) - mean(English)` at each selected
+  layer, normalized per layer.
+- Layers `24-40`, `target.pos=60`, `target.neg=-60`, `mix=0.75`.
+- `alpha=2.0` on the server.
+- 60 prompts, 48 generated tokens, temperature 0.
+
+| Arm | French | English | other | empty/errors |
+|---|---:|---:|---:|---:|
+| Glimmer HI2 v7, captured residual, `alpha=2` | **98.3%** | **0.0%** | 1.7% | 0 |
+
+The run is language-only. It does not claim Glimmer PPL, task quality, or
+calibration parity with LFM3. The captured direction is built from 10 French
+and 10 English capture prompts, disjoint from the 60 evaluation prompts.
+
 ## Artifacts
 
-- `vectors/french-v7-basis-late12-mix0p75.gguf` — the measured v7 vector.
-- `results/v7_french_language.json` — 60-prompt v7 language evaluation.
+- `vectors/french-v7-basis-late12-mix0p75.gguf` — the measured LFM3 v7 vector.
+- `vectors/french-v7-glimmer-captured-l24-40.gguf` — Glimmer HI2 v7 captured-residual vector.
+- `results/v7_french_language.json` — 60-prompt LFM3 v7 language evaluation.
+- `results/v7_glimmer_french_language.json` — 60-prompt Glimmer HI2 v7 language evaluation.
 - `results/v7_french_quality.json` — v7 French PPL/KL A/B.
 - `results/v7_english_quality.json` — v7 off-target English A/B.
 - `results/v7_ablation_late12_mix0p5_language.json` — v7 layer/mix ablation.
@@ -154,8 +177,9 @@ hix2 serve ~/models/LFM3-1.7B/model.hix2pack \
 ## Scope
 
 - 10 French and 10 English quality documents; 60 language prompts.
-- One model, one engine.
+- LFM3 (60-prompt language, PPL/KL A/B) and Glimmer HI2 v7 (60-prompt language only; no PPL).
 - `basis` is qualified; `set` is covered by reference tests but not qualified on hix2.
 - No request-level gate is used. The English PPL is an ungated steer; v7 is still not English-preserving.
 - Refusal steering is aggregate-only in this public demo because it uses reviewed harmful prompts; its vectors and prompts are not published.
 - The v7 reference intentionally rejects v6 `gate.<L>` / `mod.<L>` and `preserve_norm` until those controls are ported; the French arm does not need them.
+- The Glimmer result uses the latest hix2 Glimmer capture path and is not a calibrated strength claim.
